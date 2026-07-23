@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of a Computer Engineering graduate from Senegal specializing in Web Development and Mobile Development. Passionate about building innovative digital solutions." />
+  <meta name="keywords" content="Computer Engineer, Senegal, Web Developer, Mobile Developer, Full Stack, Portfolio, Software Engineer" />
+  <meta name="author" content="YOUR_NAME" />
+  <!-- Open Graph for social sharing -->
+  <meta property="og:title" content="BABACAR FAYE | Software Engineer" />
+  <meta property="og:description" content="Computer Engineering Graduate | Web & Mobile Developer | Dakar, Senegal" />
+  <meta property="og:type" content="website" />
+  <title>BABACAR FAYE | Software Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ NAVBAR ═══════════════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">BF</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-en="Home" data-fr="Accueil">Home</a></li>
+        <li><a href="#about" class="nav-link" data-en="About" data-fr="À Propos">About</a></li>
+        <li><a href="#skills" class="nav-link" data-en="Skills" data-fr="Compétences">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-en="Projects" data-fr="Projets">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-en="Contact" data-fr="Contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- Language toggle -->
+        <button class="lang-toggle" id="lang-toggle" aria-label="Toggle language">
+          <span id="lang-label">FR</span>
+        </button>
+        <!-- Theme toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <svg id="theme-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </button>
+        <a href="https://github.com/babacarfayeuh-a11y" target="_blank" rel="noopener" class="btn btn-outline" id="github-nav-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span class="badge-text" data-en="Available for opportunities" data-fr="Disponible pour des opportunités">Available for opportunities</span>
+      </div>
+      <div class="hero-greeting">
+        <span class="greeting-line" data-en="Hello World, I'm" data-fr="Bonjour le Monde, je suis">Hello World, I'm</span>
+      </div>
+      <h1 class="hero-name">BABACAR FAYE</h1>
+      <div class="hero-title-wrapper">
+        <span class="hero-title-static" data-en="I build" data-fr="Je construis">I build</span>
+        <span class="hero-title-dynamic" id="dynamic-title"></span>
+      </div>
+      <p class="hero-description" data-en="Computer Engineering Graduate from Senegal 🇸🇳 Passionate about crafting elegant Web & Mobile solutions that make an impact." data-fr="Diplômé en Génie Informatique du Sénégal 🇸🇳 Passionné par la création de solutions Web & Mobile élégantes qui font la différence.">
+        Computer Engineering Graduate from Senegal 🇸🇳 Passionate about crafting elegant Web & Mobile solutions that make an impact.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="view-projects-btn">
+          <span data-en="View My Projects" data-fr="Voir Mes Projets">View My Projects</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost" id="hire-me-btn">
+          <span data-en="Hire Me" data-fr="Engagez-Moi">Hire Me</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">3+</span>
+          <span class="stat-label" data-en="Years Learning" data-fr="Années d'Études">Years Learning</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">5+</span>
+          <span class="stat-label" data-en="Projects Built" data-fr="Projets Réalisés">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">4+</span>
+          <span class="stat-label" data-en="Technologies" data-fr="Technologies">Technologies</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="profile-ring-outer">
+        <div class="profile-ring-inner">
+          <img src="profile.png" alt="YOUR_NAME profile photo" class="profile-img" id="profile-img" />
+        </div>
+      </div>
+      <div class="floating-card card-top-left">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00b4ff" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <span>Full Stack Dev</span>
+      </div>
+      <div class="floating-card card-bottom-right">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        <span>Mobile Dev</span>
+      </div>
+      <div class="orbit-dot dot1"></div>
+      <div class="orbit-dot dot2"></div>
+      <div class="orbit-dot dot3"></div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span data-en="Scroll" data-fr="Défiler">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Get to Know Me" data-fr="Faites Ma Connaissance">Get to Know Me</span>
+        <h2 class="section-title" data-en="About Me" data-fr="À Propos de Moi">About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="about-card">
+            <h3 data-en="Who am I?" data-fr="Qui suis-je ?">Who am I?</h3>
+            <p data-en="I'm a passionate Computer Engineering graduate from Senegal, specialized in Web and Mobile Development. I love solving complex problems with clean, efficient code." data-fr="Je suis un diplômé passionné en Génie Informatique du Sénégal, spécialisé en Développement Web et Mobile. J'adore résoudre des problèmes complexes avec du code propre et efficace.">
+              I'm a passionate Computer Engineering graduate from Senegal, specialized in Web and Mobile Development. I love solving complex problems with clean, efficient code.
+            </p>
+            <p data-en="My journey started with a deep curiosity for technology, which led me to master modern frameworks and tools across the full development stack." data-fr="Mon parcours a débuté avec une profonde curiosité pour la technologie, ce qui m'a conduit à maîtriser les frameworks et outils modernes sur toute la chaîne de développement.">
+              My journey started with a deep curiosity for technology, which led me to master modern frameworks and tools across the full development stack.
+            </p>
+            <p data-en="Based in Dakar, I'm open to remote and international opportunities. I value collaboration, continuous learning, and creating solutions that matter." data-fr="Basé à Dakar, je suis ouvert aux opportunités à distance et internationales. Je valorise la collaboration, l'apprentissage continu et la création de solutions qui ont de l'impact.">
+              Based in Dakar, I'm open to remote and international opportunities. I value collaboration, continuous learning, and creating solutions that matter.
+            </p>
+            <div class="about-tags">
+              <span class="tag">🇸🇳 Dakar, Senegal</span>
+              <span class="tag">🎓 Génie Informatique</span>
+              <span class="tag">💻 Maintenance & Dépannage Laptop</span>
+              <span class="tag">🖥️ Windows / Linux / macOS</span>
+              <span class="tag">💡 Software & Hardware Expert</span>
+              <span class="tag">🌍 Open to Work</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-info">
+          <div class="info-card">
+            <div class="info-row">
+              <span class="info-icon">📧</span>
+              <div>
+                <span class="info-label" data-en="Email" data-fr="Email">Email</span>
+                <span class="info-value"><a href="mailto:your.email@gmail.com">your.email@gmail.com</a></span>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">📍</span>
+              <div>
+                <span class="info-label" data-en="Location" data-fr="Localisation">Location</span>
+                <span class="info-value">Dakar, Sénégal</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">🎓</span>
+              <div>
+                <span class="info-label" data-en="Degree" data-fr="Diplôme">Degree</span>
+                <span class="info-value" data-en="Computer Engineering" data-fr="Génie Informatique">Computer Engineering</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">💼</span>
+              <div>
+                <span class="info-label" data-en="Status" data-fr="Statut">Status</span>
+                <span class="info-value available" data-en="Open to Work" data-fr="Disponible">Open to Work</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">🗣️</span>
+              <div>
+                <span class="info-label" data-en="Languages" data-fr="Langues">Languages</span>
+                <span class="info-value">Français, English, Wolof</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary download-btn" id="cv-download-btn" download>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-en="Download CV" data-fr="Télécharger le CV">Download CV</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SKILLS ═══════════════════════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="What I Know" data-fr="Ce Que Je Sais">What I Know</span>
+        <h2 class="section-title" data-en="Technical Skills" data-fr="Compétences Techniques">Technical Skills</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+
+        <!-- Frontend -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🖥️</span>
+            <h3 data-en="Frontend" data-fr="Frontend">Frontend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item" data-level="95">
+              <div class="skill-info"><span>HTML5 / CSS3 / Bootstrap</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 95%"></div></div>
+            </div>
+            <div class="skill-item" data-level="90">
+              <div class="skill-info"><span>JavaScript (ES6+)</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 90%"></div></div>
+            </div>
+            <div class="skill-item" data-level="85">
+              <div class="skill-info"><span>React.js</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 85%"></div></div>
+            </div>
+            <div class="skill-item" data-level="65">
+              <div class="skill-info"><span>Angular</span><span class="skill-pct">50%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 50%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚙️</span>
+            <h3 data-en="Backend" data-fr="Backend">Backend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item" data-level="90">
+              <div class="skill-info"><span>PHP / Laravel</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 90%"></div></div>
+            </div>
+            <div class="skill-item" data-level="85">
+              <div class="skill-info"><span>REST APIs Architecture</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 85%"></div></div>
+            </div>
+            <div class="skill-item" data-level="85">
+              <div class="skill-info"><span>MySQL / PostgreSQL</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 85%"></div></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <div class="skill-info"><span>Docker & Containers</span><span class="skill-pct">65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 65%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile & Cross-Platform -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">📱</span>
+            <h3 data-en="Mobile & Cross-Platform" data-fr="Mobile & Multiplateforme">Mobile & Cross-Platform</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item" data-level="80">
+              <div class="skill-info"><span>React Native</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 90%"></div></div>
+            </div>
+            <div class="skill-item" data-level="75">
+              <div class="skill-info"><span>Flutter / Dart</span><span class="skill-pct">65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 65%"></div></div>
+            </div>
+            <div class="skill-item" data-level="70">
+              <div class="skill-info"><span>Android Native (Java/Kotlin)</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 70%"></div></div>
+            </div>
+            <div class="skill-item" data-level="75">
+              <div class="skill-info"><span>Firebase / Web Services</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 70%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DevOps & Databases -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3 data-en="DevOps & Databases" data-fr="DevOps & BDD">DevOps & BDD</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item" data-level="90">
+              <div class="skill-info"><span>Docker / Docker Compose</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 70%"></div></div>
+            </div>
+            <div class="skill-item" data-level="85">
+              <div class="skill-info"><span>Git / GitHub Workflows</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 85%"></div></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <div class="skill-info"><span>Linux Admin / Bash</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 75%"></div></div>
+            </div>
+            <div class="skill-item" data-level="75">
+              <div class="skill-info"><span>CI/CD & Deployment</span><span class="skill-pct">65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 65%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hardware & IT Maintenance -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">💻🔧</span>
+            <h3 data-en="Hardware & IT Maintenance" data-fr="Maintenance Informatique & Support">Hardware & IT Maintenance</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item" data-level="95">
+              <div class="skill-info"><span>Dépannage Laptop (Hardware & Software)</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 95%"></div></div>
+            </div>
+            <div class="skill-item" data-level="95">
+              <div class="skill-info"><span>Démontage / Réparation / Remontage</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 95%"></div></div>
+            </div>
+            <div class="skill-item" data-level="90">
+              <div class="skill-info"><span>OS Installation (Windows, Linux, macOS)</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 90%"></div></div>
+            </div>
+            <div class="skill-item" data-level="90">
+              <div class="skill-info"><span>Activation OS / Suite Microsoft Office</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 90%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tech Stack Logos -->
+      <div class="tech-stack reveal">
+        <h3 class="tech-stack-title" data-en="Technologies I Master" data-fr="Technologies Maîtrisées">Technologies I Master</h3>
+        <div class="tech-logos">
+          <div class="tech-logo" title="PHP / Laravel"><div class="tech-logo-inner">Laravel</div></div>
+          <div class="tech-logo" title="PHP"><div class="tech-logo-inner">PHP</div></div>
+          <div class="tech-logo" title="MySQL"><div class="tech-logo-inner">MySQL</div></div>
+          <div class="tech-logo" title="PostgreSQL"><div class="tech-logo-inner">Postgres</div></div>
+          <div class="tech-logo" title="Docker"><div class="tech-logo-inner">🐳 Docker</div></div>
+          <div class="tech-logo" title="React.js"><div class="tech-logo-inner">React</div></div>
+          <div class="tech-logo" title="Bootstrap"><div class="tech-logo-inner">Bootstrap</div></div>
+          <div class="tech-logo" title="HTML5 / CSS3"><div class="tech-logo-inner">HTML/CSS</div></div>
+          <div class="tech-logo" title="JavaScript"><div class="tech-logo-inner">JS</div></div>
+          <div class="tech-logo" title="Angular"><div class="tech-logo-inner">Angular</div></div>
+          <div class="tech-logo" title="Git"><div class="tech-logo-inner">Git</div></div>
+          <div class="tech-logo" title="React Native"><div class="tech-logo-inner">RN</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PROJECTS ═══════════════════════════════ -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="What I've Built" data-fr="Ce Que J'ai Construit">What I've Built</span>
+        <h2 class="section-title" data-en="Featured Projects" data-fr="Projets en Vedette">Featured Projects</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- Projet 1: PLATEFORME-AGRIGOLE-NUMERIQUE -->
+        <div class="project-card reveal featured" data-category="web mobile fullstack">
+          <div class="featured-badge" data-en="⭐ Featured" data-fr="⭐ En Vedette">⭐ Featured</div>
+          <div class="project-card-inner">
+            <div class="project-header">
+              <div class="project-icon-wrap">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00b4ff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/babacarfayeuh-a11y/PLATEFORME-AGRIGOLE-NUMERIQUE" target="_blank" rel="noopener" class="icon-link" title="Voir le code sur GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title" data-en="Digital Agricultural Platform" data-fr="Plateforme Agricole Numérique">Plateforme Agricole Numérique</h3>
+            <p class="project-desc" data-en="A full-stack agricultural platform with mobile app, spatial data mapping (PostGIS), containerized with Docker, featuring Wave & Orange Money payment integration." data-fr="Une plateforme agricole full-stack complète avec application mobile, cartographie géospatiale (PostGIS), containerisée avec Docker et intégrant les paiements mobile Wave & Orange Money.">
+              Une plateforme agricole full-stack complète avec application mobile, cartographie géospatiale (PostGIS), containerisée avec Docker et intégrant les paiements mobile Wave & Orange Money.
+            </p>
+            <div class="project-tags">
+              <span class="ptag">Laravel</span>
+              <span class="ptag">React Native</span>
+              <span class="ptag">PostgreSQL / PostGIS</span>
+              <span class="ptag">Docker</span>
+              <span class="ptag">Wave API</span>
+              <span class="ptag">Orange Money</span>
+              <span class="ptag">JavaScript</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <!-- Projet 2: AgriEcom-PHP -->
+        <div class="project-card reveal" data-category="web fullstack">
+          <div class="project-card-inner">
+            <div class="project-header">
+              <div class="project-icon-wrap">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/babacarfayeuh-a11y/AgriEcom-PHP" target="_blank" rel="noopener" class="icon-link" title="Voir le code sur GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title" data-en="AgriEcom Platform" data-fr="Plateforme E-Commerce AgriEcom">Plateforme E-Commerce AgriEcom</h3>
+            <p class="project-desc" data-en="An e-commerce web platform for agricultural products featuring product catalog, order management, user accounts, and database integration." data-fr="Une plateforme web e-commerce dédiée aux produits agricoles intégrant la gestion du catalogue, le suivi des commandes, la gestion des utilisateurs et une base de données MySQL.">
+              Une plateforme web e-commerce dédiée aux produits agricoles intégrant la gestion du catalogue, le suivi des commandes, la gestion des utilisateurs et une base de données MySQL.
+            </p>
+            <div class="project-tags">
+              <span class="ptag">PHP</span>
+              <span class="ptag">MySQL</span>
+              <span class="ptag">HTML5 / CSS3</span>
+              <span class="ptag">JavaScript</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+      </div>
+
+      <div class="projects-cta reveal">
+        <p data-en="Want to see more of my work?" data-fr="Vous voulez voir plus de mes travaux ?">Want to see more of my work?</p>
+        <a href="https://github.com/babacarfayeuh-a11y" target="_blank" rel="noopener" class="btn btn-primary" id="github-all-projects-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span data-en="View All on GitHub" data-fr="Voir Tout sur GitHub">View All on GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Let's Connect" data-fr="Connectons-Nous">Let's Connect</span>
+        <h2 class="section-title" data-en="Get In Touch" data-fr="Prendre Contact">Get In Touch</h2>
+        <div class="section-line"></div>
+        <p class="section-desc" data-en="Have a project in mind? Want to collaborate? Or just want to say hi? I'd love to hear from you!" data-fr="Vous avez un projet en tête ? Vous souhaitez collaborer ? Ou juste dire bonjour ? J'adorerais avoir de vos nouvelles !">
+          Have a project in mind? Want to collaborate? Or just want to say hi? I'd love to hear from you!
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="contact-label" data-en="Email" data-fr="Email">Email</span>
+                <a href="mailto:your.email@gmail.com" class="contact-value">babacarfayeuh@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.48C1.51 2.43 2.27 1.5 3.32 1.5h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.38-.38a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label" data-en="Phone / WhatsApp" data-fr="Téléphone / WhatsApp">Phone / WhatsApp</span>
+                <a href="tel:+221XXXXXXXXX" class="contact-value">+221 705450532</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-label" data-en="Location" data-fr="Localisation">Location</span>
+                <span class="contact-value">Dakar, Sénégal 🇸🇳</span>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="https://github.com/babacarfayeuh-a11y" target="_blank" rel="noopener" class="social-link" title="GitHub" id="github-contact-btn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/babacar-faye-493808290" target="_blank" rel="noopener" class="social-link" title="LinkedIn" id="linkedin-contact-btn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="https://twitter.com/YOUR_TWITTER" target="_blank" rel="noopener" class="social-link" title="Twitter/X" id="twitter-contact-btn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.738l7.732-8.835L1.254 2.25H8.08l4.254 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" data-en="Full Name" data-fr="Nom Complet">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email" data-en="Email Address" data-fr="Adresse Email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="subject" data-en="Subject" data-fr="Sujet">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Collaboration" required />
+            </div>
+            <div class="form-group">
+              <label for="message" data-en="Message" data-fr="Message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn" id="submit-contact-btn">
+              <span class="btn-text" data-en="Send Message" data-fr="Envoyer le Message">Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">BABACAR FAYE</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy" data-en="Built with ❤️ from Dakar, Senegal 🇸🇳 — Open to global opportunities." data-fr="Construit avec ❤️ depuis Dakar, Sénégal 🇸🇳 — Ouvert aux opportunités mondiales.">
+        Built with ❤️ from Dakar, Senegal 🇸🇳 — Ouvert aux opportunités mondiales.
+      </p>
+      <p class="footer-year">© <span id="year"></span> BABACAR FAYE. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
