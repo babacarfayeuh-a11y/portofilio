@@ -6,7 +6,7 @@
   'use strict';
 
   /* ── State ───────────────────────────────────────────── */
-  let currentLang = 'en';
+  let currentLang = 'fr';
   let isDark = true;
   let particleAnimId;
 
@@ -214,14 +214,14 @@
     const label = $('#lang-label');
     if (!btn) return;
 
-    const saved = localStorage.getItem('portfolio_lang') || 'en';
+    const saved = localStorage.getItem('portfolio_lang') || 'fr';
     currentLang = saved;
-    label.textContent = saved === 'en' ? 'FR' : 'EN';
+    label.textContent = saved === 'fr' ? 'EN' : 'FR';
     applyLang(saved);
 
     btn.addEventListener('click', () => {
-      currentLang = currentLang === 'en' ? 'fr' : 'en';
-      label.textContent = currentLang === 'en' ? 'FR' : 'EN';
+      currentLang = currentLang === 'fr' ? 'en' : 'fr';
+      label.textContent = currentLang === 'fr' ? 'EN' : 'FR';
       localStorage.setItem('portfolio_lang', currentLang);
       applyLang(currentLang);
     });
